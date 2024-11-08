@@ -1,4 +1,3 @@
-## Introduction
 The main goal of this project is to write a new operating system for vintage hardware and for that we need a physical disk to boot. It is becoming increasingly problematic, that we are living in times in which disk drives are dying out anyway - and very few computers still have an interface for floppies. You will probably end up having to use an external USB floppy drive. The good thing is: These usually have their own controller that abstracts the low-level handling, so that a disk can be used as a block device (similar to a USB stick). The disadvantage is that we are dependent on the correct firmware implementation, as we want to copy the image exactly. In fact, some preparatory work is necessary to make the disks usable at all.
 
 ## Understanding floppies
